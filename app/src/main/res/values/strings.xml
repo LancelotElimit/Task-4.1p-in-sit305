@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Personal Event Planner</string>
+    <string name="menu_event_list">Event List</string>
+    <string name="menu_add_event">Add Event</string>
+    <string name="upcoming_events">Upcoming Events</string>
+    <string name="empty_state_message">No events found.</string>
+    <string name="add_event_title">Add New Event</string>
+    <string name="edit_event_title">Edit Event</string>
+    <string name="hint_title">Event title</string>
+    <string name="hint_category">Category (for example: Work, Social, Travel)</string>
+    <string name="hint_location">Location</string>
+    <string name="hint_date_time">Date and time</string>
+    <string name="button_pick_date">Select Date</string>
+    <string name="button_pick_time">Select Time</string>
+    <string name="no_date_selected">Date: not selected</string>
+    <string name="no_time_selected">Time: not selected</string>
+    <string name="selected_date_value">Date: %1$s</string>
+    <string name="selected_time_value">Time: %1$s</string>
+    <string name="button_save_event">Save Event</string>
+    <string name="button_update_event">Update Event</string>
+    <string name="button_delete_event">Delete Event</string>
+    <string name="button_edit">Edit</string>
+    <string name="button_delete">Delete</string>
+    <string name="error_title_required">Title must not be empty.</string>
+    <string name="error_date_required">Please select a date and time.</string>
+    <string name="error_past_datetime">Past date/time is not allowed.</string>
+    <string name="error_event_not_found">The selected event could not be found.</string>
+    <string name="message_event_saved">Event saved successfully.</string>
+    <string name="message_event_updated">Event updated successfully.</string>
+    <string name="message_event_deleted">Event deleted successfully.</string>
+    <string name="default_category">General</string>
+    <string name="default_location">No location provided</string>
+    <string name="category_value">Category: %1$s</string>
+    <string name="location_value">Location: %1$s</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_event_list">
+
+    <fragment
+        android:id="@+id/navigation_event_list"
+        android:name="com.example.personaleventplanner.ui.EventListFragment"
+        android:label="@string/menu_event_list">
+        <action
+            android:id="@+id/action_eventList_to_editEvent"
+            app:destination="@id/editEventFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_add_event"
+        android:name="com.example.personaleventplanner.ui.AddEventFragment"
+        android:label="@string/menu_add_event" />
+
+    <fragment
+        android:id="@+id/editEventFragment"
+        android:name="com.example.personaleventplanner.ui.EditEventFragment"
+        android:label="@string/edit_event_title">
+        <argument
+            android:name="eventId"
+            app:argType="long" />
+    </fragment>
+
+</navigation>
